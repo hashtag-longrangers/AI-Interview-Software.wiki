@@ -1,0 +1,2 @@
+We developped a AI interview emotion recognition platform to analyze the emotions of job candidates.
+We analye facial, vocal and textual emotions, using mostly deep learning based approaches. We deployed a web app using Flask :
