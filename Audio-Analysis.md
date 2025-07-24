@@ -1,4 +1,4 @@
-![Audio](https://raw.githubusercontent.com/aryasoni98/AI-Interview/master/Images/Audio.png)
+![Audio](https://raw.githubusercontent.com/hashtag-longrangers/AI-Interview-Software/master/Images/Audio.png)
 
 #### Pipeline
 

@@ -1,6 +1,6 @@
 # Speech Emotion Recognition
 
-![image](https://raw.githubusercontent.com/aryasoni98/AI-Interview/master/Images/Audio.png)
+![image](https://raw.githubusercontent.com/hashtag-longrangers/AI-Interview-Software/master/Images/Audio.png)
 
 The aim of this section is to explore speech emotion recognition techniques from an audio recording.
 

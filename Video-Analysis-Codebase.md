@@ -2,7 +2,7 @@
 
 The aim of this section is to explore facial emotion recognition techniques from a live webcam video stream.
 
-![image](https://raw.githubusercontent.com/aryasoni98/AI-Interview/master/Images/Video.png)
+![image](https://raw.githubusercontent.com/hashtag-longrangers/AI-Interview-Software/master/Images/Video.png)
 
 ## Data
 
